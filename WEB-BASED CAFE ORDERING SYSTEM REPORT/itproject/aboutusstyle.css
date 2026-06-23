@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100&family=Quicksand&display=swap');
+
+*{
+	margin: 0;
+	padding: 0;
+	outline: none;
+	border: none;
+	text-decoration: none;
+	box-sizing: border-box;
+	font-family: 'Quicksand', sans-serif;
+	
+	}
+
+
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    transition:0.5s;
+    background: #dfe9f5; 
+}
+
+.row{
+    width:60%;
+    height:600px;
+    color:black;
+    background-color: gainsboro;
+    background-repeat: no-repeat;
+    background-size: 900px;
+    padding-left: 180px;
+    padding-top:180px;
+}
+.row i{
+    color:orangered;
+    margin: 10px;
+}
+.box{
+    width: 480px;
+    height: 300px;
+    padding:15px;
+    background-color:gainsboro
+}
+.contact{
+    float:right;
+    height: 600px;
+    width: 40%;
+    margin: 20px;
+    padding-top:40px;
+    text-align: center;
+    background-color:rgb(253, 218, 176);
+}
+
+.uname{
+
+    height: 30px;
+    width: 300px;
+    
+    border: 2px solid black;
+    margin-top:20px;
+    margin-bottom: 20px;
+}
+.submit{
+    height:30px;
+    padding: 5px;
+    background-color:orangered;
+    border:none;
+    color:white;
+    border-radius:5px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.formtext{
+    
+    height :300px;
+    width:400px;
+    border:2px solid black;
+
+}
+
+nav{
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	height: 100%;
+	left: 0;
+	background: #fff;
+	width: 90px;
+	overflow: hidden;
+	transition: width 0.2s linear;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+}
+
+.logo{
+	text-align: center;
+	display: flex;
+	transition: all 0.5s ease;
+	margin: 10px 10px 10px 10px;
+}
+
+.logo img{
+	width: 45px;
+	height: 45px;
+	border-radius: 50%;
+}
+ 
+.logo span{
+	font-weight: bold;
+	padding-left: 15px;
+	font-size: 18px;
+	text-transform: uppercase;
+}
+
+a{
+	position: relative;
+    color: rgb(85, 83, 83);
+	font-size: 16px;
+	display: table;
+	width: 300px;
+	padding: 10px;
+}
+
+.fas{
+	position: relative;
+	width: 70px; 
+	height: 40px;
+	top: 14px;
+	font-size: 20px;
+	text-align: center;
+}
+
+
+
+.nav-item {
+    position: relative;
+    top:12px;
+    margin-left: 10px;
+}
+a:hover{
+    background: #eee
+}
+
+nav:hover{
+    width: 280px;
+    transition: all 0.5s ease;
+}
+
+
+
+.container{
+	text-align: center;
+	background: #f5f5f5;
+}
+
+.header{
+	padding-top: 60px;
+	color: #444;
+	font-size: 20px;
+	margin: auto;
+	line-height:50px;
+}
+
+.sub-container{
+	max-width: 1200px;
+	margin: auto;
+	padding: 48px 0;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content:center;
+}
+
+.teams {
+	margin: 10px;
+	padding: 22px;
+	max-width: 100%;
+	cursor: pointer;
+	transition: 0.4s;
+	box-sizing: border-box;
+}
+
+.teams:hover {
+	background: #ddd;
+	border-radius: 12px;
+}
+.teams img {
+	width: 200px;
+	height: 200px;
+}
+
+.name{
+	padding: 12px;
+	font-weight: bold;
+	font-size: 16px;
+	text-transform: uppercase;
+}
+.desig {
+	font-style: italic;
+	color: #888;
+}
+
+.about {
+	margin: 20px 0;
+	font-weight: lighter;
+	color: #4e4e4e;
+}
+.social-links {
+	margin: 14px;
+}
+.social-links a {
+	display: inline-block;
+	height: 30px;
+	width: 30px;
+	transition: 0.4s;
+}
+.social-links a:hover{
+transform: scale(1.5);
+}
+.social-links a i{
+	color: #444
+}
+
+@media screen and (max-width: 600px)
+	.teams{
+		max-width:100px;
+	}
+	
+
